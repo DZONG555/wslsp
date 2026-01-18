@@ -1,2 +1,2 @@
 # wslsp
-就为进lsp内测
+lsp我来了
